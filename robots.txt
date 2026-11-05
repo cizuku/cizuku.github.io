@@ -5,3 +5,4 @@ Disallow: /fdma/
 Disallow: /fukufuku/
 Disallow: /speed/
 Disallow: /empire/
+Disallow: /console/
