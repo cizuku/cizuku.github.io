@@ -25,10 +25,11 @@ a {
   text-decoration: none;
 }
 #aboutme {
-  width: 400px;
+  width: 550px;
   margin: 0 auto;
 }
 ul {
+  list-style: none;
   width: fit-content;
   margin: 0 auto;
   text-align: left;
